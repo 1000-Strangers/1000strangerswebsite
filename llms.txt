@@ -1,14 +1,15 @@
 # 1000 Strangers
 
-> A free short film and website encouraging people in Ireland (north and south) to adopt or foster rescue animals. Not tied to any one shelter or charity.
+> A free short video and website encouraging people in Ireland (north and south) to adopt or foster rescue animals. Independent campaign, not tied to any one shelter or charity. Donations go straight to each rescue. Also in Irish at /ga/.
 
 ## Pages
-- [Home](https://1000strangers.com/): the film and the campaign
+- [Home](https://1000strangers.com/): the video and the campaign
 - [The numbers](https://1000strangers.com/numbers/): dogs entering Irish council pounds each year, outcomes, and who pays for rescue
-- [Adopt](https://1000strangers.com/adopt/): how adopting from an Irish rescue works, fostering, volunteering, common myths
-- [Shelters](https://1000strangers.com/shelters/): directory of 153 rescues, shelters and council pounds across all 32 counties, with donate links and cruelty helplines
+- [Adopt](https://1000strangers.com/adopt/): how adopting from an Irish rescue works, the first 90 days, fostering, volunteering, common myths, puppies at Christmas
+- [Am I ready?](https://1000strangers.com/am-i-ready/): six questions to check if now is the right time to adopt
+- [Shelters](https://1000strangers.com/shelters/): directory of 215 rescues, shelters, charities and council pounds across all 32 counties, with charity numbers, donate links and cruelty helplines
 - [Lost and found](https://1000strangers.com/lost-found/): what to do if you lose or find a pet in Ireland
-- [About](https://1000strangers.com/about/): who made the film and how rescues can use it
+- [About](https://1000strangers.com/about/): who made the video, how rescues can use it, press pack
 
 ## Shelters by county
 - [County Antrim](https://1000strangers.com/shelters/antrim/)
